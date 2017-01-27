@@ -14,7 +14,7 @@ static const double kspec[] = { 0.4, 0.4, 0.4 };    /* 鏡面反射率　　　　　　 */
 static const double kshi    = 60.0;                 /* 輝き係数　　　　　　　 */
 
 /* 球のデータ */
-static const double center[] = { 0.0, 0.0, 4.0 };   /* 球の中心位置　　　　   */
+static const double center[] = { 0.0, 0.0, -4.0 };  /* 球の中心位置　　　　   */
 static const double radius = 1.0;                   /* 球の半径               */
 
 /* 視点とスクリーンの距離 */
