@@ -24,16 +24,16 @@ static const double h = 1.0;
 void draw(int width, int height)
 {
   /* 画面上の画素の位置 */
-  int xd, yd;
+  int xi, yi;
 
   /* 画面上のすべての画素について */
-  for (yd = 0; yd < height; ++yd)
+  for (yi = 0; yi < height; ++yi)
   {
-    for (xd = 0; xd < width; ++xd)
+    for (xi = 0; xi < width; ++xi)
     {
       /* スクリーン上の位置 */
-      double xs = (double)(xd * 2 - width) / (double)height;
-      double ys = (double)(yd * 2 - height) / (double)height;
+      double xs = (double)(xi * 2 - width) / (double)height;
+      double ys = (double)(yi * 2 - height) / (double)height;
 
       /* 画素の色 */
       double c[3];
@@ -44,7 +44,7 @@ void draw(int width, int height)
       c[2] = 0.5;
 
       /* 画面上の画素に色を付ける */
-      point(xd, yd, c);
+      point(xi, yi, c);
     }
   }
 }
